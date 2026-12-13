@@ -1,0 +1,40 @@
+{
+  "name": "kamiseta-bohol",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "db:push": "drizzle-kit push",
+    "db:seed": "tsx scripts/seed.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource-variable/fraunces": "^5.3.2",
+    "@fontsource-variable/inter": "^5.3.2",
+    "@neondatabase/serverless": "*",
+    "@vercel/blob": "*",
+    "drizzle-orm": "*",
+    "jose": "*",
+    "next": "*",
+    "pg": "^8.23.1",
+    "react": "*",
+    "react-dom": "*",
+    "sharp": "*",
+    "zod": "*"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "*",
+    "@types/node": "*",
+    "@types/pg": "^8.23.1",
+    "@types/react": "*",
+    "@types/react-dom": "*",
+    "dotenv": "*",
+    "drizzle-kit": "*",
+    "postcss": "*",
+    "tailwindcss": "*",
+    "tsx": "*",
+    "typescript": "*"
+  }
+}
